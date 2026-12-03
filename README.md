@@ -1,9 +1,7 @@
 # fallgraph
 
-> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Source version is 0.1.0. Install directly from GitHub until the first registry release.
 
-[![Version](https://img.shields.io/npm/v/fallgraph.svg)](https://npmjs.org/package/fallgraph)
-[![License](https://img.shields.io/npm/l/fallgraph.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/%3C%2F%3E-TypeScript-%230074c1.svg)](https://www.typescriptlang.org/)
 
 Visualize value chains from requirements to implementation to user value.
